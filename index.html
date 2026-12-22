@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Westwood High School - Access Terminal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="terminal">
+
+        <div class="school-header">
+            WESTWOOD HIGH SCHOOL
+        </div>
+
+        <h1>FINAL ACCESS TERMINAL</h1>
+
+        <p class="instruction">
+            You have collected 8 code letters throughout Westwood High School.
+        </p>
+
+        <p class="instruction">
+            Enter the letters in the correct discovery order.
+        </p>
+
+        <div class="code-container">
+
+            <input class="code-letter" maxlength="1" aria-label="Letter 1">
+            <input class="code-letter" maxlength="1" aria-label="Letter 2">
+            <input class="code-letter" maxlength="1" aria-label="Letter 3">
+            <input class="code-letter" maxlength="1" aria-label="Letter 4">
+            <input class="code-letter" maxlength="1" aria-label="Letter 5">
+            <input class="code-letter" maxlength="1" aria-label="Letter 6">
+            <input class="code-letter" maxlength="1" aria-label="Letter 7">
+            <input class="code-letter" maxlength="1" aria-label="Letter 8">
+
+        </div>
+
+        <button id="verifyButton" type="button">
+            VERIFY CODE
+        </button>
+
+        <div id="result" class="result" role="status" aria-live="polite">
+            SYSTEM STATUS: AWAITING CODE
+        </div>
+
+        <footer class="footer">
+            WESTWOOD HIGH SCHOOL SECURITY SYSTEM
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
