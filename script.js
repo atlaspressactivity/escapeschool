@@ -62,6 +62,9 @@ inputs.forEach((input, index) => {
 
         inputs[Math.min(pasted.length, 7)].focus();
 
+        result.className = "result";
+        result.textContent = "SYSTEM STATUS: CODE IN PROGRESS";
+
     });
 
 });
@@ -91,10 +94,13 @@ function verifyCode() {
             "<strong>CONGRATULATIONS!</strong><br>" +
             "YOU HAVE SUCCESSFULLY ESCAPED FROM " +
             "WESTWOOD HIGH SCHOOL!<br><br>" +
+
             "<strong>YOUR ESCAPE IS COMPLETE!</strong><br><br>" +
+
             "<strong>ENJOYED THE CHALLENGE?</strong><br>" +
             "If you enjoyed this book and would like to see " +
             "more adventures like this, please leave us your feedback!<br><br>" +
+
             "<strong>THANK YOU FOR PLAYING!</strong><br>" +
             "ATLAS PRESS";
 
