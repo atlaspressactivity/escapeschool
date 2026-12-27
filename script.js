@@ -1,6 +1,6 @@
 
 // Change WESTWOOD to your actual secret code
-const SECRET_CODE = "WESTWOOD";
+const SECRET_CODE = "RTAEYJBW";
 
 const inputs = Array.from(
     document.querySelectorAll(".code-letter")
